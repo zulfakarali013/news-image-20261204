@@ -5,7 +5,7 @@
 [![reward](https://make.fun/badge/news-image-20261204/zulfakarali013/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
 One image that sums up the world's news of **Friday 4 December 2026**: a drawn broadsheet
-with 25 dated and sourced stories across 6 continents — the Papua riot toll climbing to 62
+with 33 dated and sourced stories across 6 continents — the Papua riot toll climbing to 62
 (Indonesian police, via Reuters/AP), India's surprise half-point repo hike to 6.00%, Kyiv's
 day of mourning with the toll updated that morning to 14 killed, US November payrolls
 falling 6,000 against a +90,000 forecast, Iran's unverified claim of three more tankers
